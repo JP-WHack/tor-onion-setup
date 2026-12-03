@@ -1,6 +1,6 @@
 # tor-onion-setup
 
-> ワンコマンドで立ち上げる、Tor Hidden Service。
+> ワンコマンドで .onion を立ち上げる、Tor Hidden Service セットアップ。
 
 `Bash`&nbsp;&nbsp;`Tor`&nbsp;&nbsp;`MIT`
 
